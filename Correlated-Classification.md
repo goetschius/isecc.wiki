@@ -9,7 +9,7 @@
 
 ### Examples
 
-See [here](Correlated Classification Examples)
+See [[Correlated Classification Examples]]
 
 ### Observations
 
