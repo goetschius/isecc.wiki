@@ -24,7 +24,7 @@ These instructions are for a dataset that is ready for `ISECC` and has gone thro
 
     * For extract 
 
-       * [_**You’d better have a really good reason for not doing localmotioncorrection!!!**_]
+       * _**You’d better have a really good reason for not doing localmotioncorrection!!!**_
 
        * `mkdir J##`
 
