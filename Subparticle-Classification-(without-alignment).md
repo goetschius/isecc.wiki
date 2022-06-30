@@ -20,7 +20,7 @@ Crucial points:
 * **_Do not_** use the `fullexpand_subpart_PRIOR.star` file. That's for local refinement
 * You cannot use GPU acceleration if you're not doing alignments (unless this has changed recently)
 * Use fast subsets to make the first 10-15 iterations go faster
-* See notes below on [[Making a good mask|#making-a-good-mask-for-classification]]. _You'll probably want to use a reference mask to isolate your Fab of interest from nearby sites_
+* See notes below on [[Making a good mask|Subparticle-Classification-%28without-alignment%29#making-a-good-mask-for-classification]]. _You'll probably want to use a reference mask to isolate your Fab of interest from nearby sites_
 
 ![image](https://user-images.githubusercontent.com/108423095/176754642-eaea5487-86a1-4c1b-bcf0-1e49ead3f697.png)
 
