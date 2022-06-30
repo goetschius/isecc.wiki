@@ -107,23 +107,23 @@ In the above example you'll note: Data sign is: -1 : "light-on-dark" relion stan
  
 ### Example (v2)
 
-#### Load the isecc module
+1. Load the isecc module
 ```
-module load isecc/current
+   module load isecc/current
 ```
  
-* Run the `dump_cs_parameters_v2.py` script
+2. Run the `dump_cs_parameters_v2.py` script
 
-* You want to run it on the final `_particles.cs` file from your refinement. I.e., `cryosparc_P3_J88_007_particles.cs`
+   * You want to run it on the final `_particles.cs` file from your refinement. I.e., `cryosparc_P3_J88_007_particles.cs`
 
-* Find this file in `/storage/cryosparc/{PSU_ID}/{ProjectNumber}/{JobNumber}/`
+   * Find this file in `/storage/cryosparc/{PSU_ID}/{ProjectNumber}/{JobNumber}/`
 
-* This will dump EVERY parameter for the first two particles in the dataset. Useful for debugging.
+   * This will dump EVERY parameter for the first two particles in the dataset. Useful for debugging.
 
-* If a value is 0, it probably hasn’t been determined yet.
+   * If a value is 0, it probably hasn’t been determined yet.
 
 ```
-/opt/python/isecc/bin/python3.5 /opt/isecc/current/dump_cs_parameters_v2.py J88/cryosparc_P3_J88_007_particles.cs
+    /opt/python/isecc/bin/python3.5 /opt/isecc/current/dump_cs_parameters_v2.py J88/cryosparc_P3_J88_007_particles.cs
 ```
  
 
