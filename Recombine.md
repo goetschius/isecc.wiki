@@ -1,3 +1,16 @@
+**I strongly recommend that you DO NOT use this script— the version history is a nightmare, and if you don’t follow the assumptions precisely, you’re asking for trouble.**
+
+Instead, please recombine in Chimera after fitting to a consensus (i.e., poorer resolution) map.
+
+You’ll need to use the vop maximum command in Chimera.
+
+See: https://discuss.cryosparc.com/t/how-to-combine-two-local-refined-maps-of-two-parts-from-one-protein-into-one-map-in-cryosparc/6257
+
+
+***
+The below is maintained purely for historical reasons:
+
+
 The current version of the script will only work _if you made pentavalent and hexavalent subparticles_ (ie. papillomavirus or polyomavirus)
 
 1. First we need to load ISECC
