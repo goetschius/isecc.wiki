@@ -1,6 +1,7 @@
+
 # Icosahedral Subparticle Extraction & Correlated Classification
 
-### Programs:
+### Programs
 * [Subparticle Extraction](https://github.com/goetschius/isecc/wiki/Subparticle-Extraction)
   * RELION/3.1 input
   * cryoSPARC input (LEGACY)
@@ -19,14 +20,14 @@
 * Great for partially saturated complexes, or symmetry-class
 * [Tips, tricks, and examples](https://github.com/goetschius/isecc/wiki/Subparticle-Classification-(without-alignment))
 
-### Special circumstances:
+### Special circumstances
 * Moving cryoSPARC particles to RELION/3.1
    * **_Avoid this if possible!_**
    * Your main concern is whether your data has the appropriate sign.
    * If you're gonna do it anyway, click [here](https://github.com/goetschius/isecc/wiki/Moving-cryoSPARC-particles-to-RELION)
    * Instead, I'd recommend re-extracting your cryoSPARC particles in RELION/3.1 and then polishing & doing CtfRefine.
 
-### Common pipelines:
+### Common pipelines
 ---
 #### Subparticle Classification
  1. Icosahedral refinement
