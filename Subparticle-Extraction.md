@@ -50,7 +50,7 @@ module load relion
 
 (I run a check within ISECC, but never rely on software if you can help it!)
 
-#### **_!!!Please idealize your vector!!!_**
+**_!!!Please idealize your vector!!!_**
 
 i.e., for fivefold, multiply your z by 0.618 to get y
 
