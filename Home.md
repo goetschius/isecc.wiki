@@ -1,29 +1,29 @@
 # Icosahedral Subparticle Extraction & Correlated Classification
 
 ### Programs:
-* Subparticle Extraction
-  * RELION/3.1 input:
+* [Subparticle Extraction](https://github.com/goetschius/isecc/wiki/Subparticle-Extraction)
+  * RELION/3.1 input
   * cryoSPARC input (LEGACY)
 * Papillomavirus programs (T=7d viruses)
-   * Diameter analysis, intercapsomer deviations: 
-* Symbreak: 
-* Correlated Classification: 
-* Recombine: 
-* dump_cs_parameters: 
+   * [Diameter analysis, intercapsomer deviations](https://github.com/goetschius/isecc/wiki/ISECC-Evaluate-Motions)
+* [Symbreak](https://github.com/goetschius/isecc/wiki/Symbreak)
+* [Correlated Classification](https://github.com/goetschius/isecc/wiki/Correlated-Classification)
+* [Recombine](https://github.com/goetschius/isecc/wiki/Recombine)
+* [dump_cs_parameters](https://github.com/goetschius/isecc/wiki/Dump-cryoSPARC-Parameters) 
 
 ### Local Refinement for subparticles in RELION/3.1
 * Great for papillomavirus and polyomavirus
-* Tips, tricks, and examples here: 
+* [Tips, tricks, and examples](https://github.com/goetschius/isecc/wiki/Subparticle-refinement-in-RELION-3.1)
 
 ### 3D Classification for subparticles in RELION/3.1
-* Great for partially saturated complexes, or symmetry-clash
-* Tips, tricks, and examples here: 
+* Great for partially saturated complexes, or symmetry-class
+* [Tips, tricks, and examples](https://github.com/goetschius/isecc/wiki/Subparticle-Classification-(without-alignment))
 
 ### Special circumstances:
 * Moving cryoSPARC particles to RELION/3.1
    * **_Avoid this if possible!_**
    * Your main concern is whether your data has the appropriate sign.
-   * If you're gonna do it anyway, click here
+   * If you're gonna do it anyway, click [here](https://github.com/goetschius/isecc/wiki/Moving-cryoSPARC-particles-to-RELION)
    * Instead, I'd recommend re-extracting your cryoSPARC particles in RELION/3.1 and then polishing & doing CtfRefine.
 
 ### Common pipelines:
@@ -52,7 +52,7 @@
     1. Example: papillomavirus
 
 #### Symbreak (via ISECC)
-1. See "subparticle classification" section
+1. See [Subparticle classification](https://github.com/goetschius/isecc/wiki#subparticle-classification)
 
 #### Correlated Classification
-1. See "subparticle classification" section
+1. See [Subparticle classification](https://github.com/goetschius/isecc/wiki#subparticle-classification)
