@@ -94,7 +94,7 @@ These instructions are for a dataset that is ready for `ISECC` and has gone thro
 
        * `module load relion/4.0beta3/11.2 [or 11.4, etc]`
 
-       * `relion_convert_star --i cryosparc_P#_J#_###_particles.star --o --i cryosparc_P#_J#_###_particles_convert.star`
+       * `relion_convert_star --i cryosparc_P#_J#_###_particles.star --o cryosparc_P#_J#_###_particles_convert.star`
 
       **Dan note:** I have changed the above command (now `relion_convert_star`) to avoid wasting disk space if you don't have to flip the sign
 
