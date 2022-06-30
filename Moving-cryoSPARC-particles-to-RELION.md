@@ -1,7 +1,8 @@
-### General Note: 
-
+### General Note
+--- 
 These instructions are for a dataset that is ready for `ISECC` and has gone through `local motion correction` and a `homogeneous refinement`. If you are using these instructions for general transfers and did not do `local motion correction`, when that is called below you will use your extract job, make sure to check how these files are called so you are using the correct verbage. If you want to move particles to `relion` before a `homogeneous refinement` you can use the `particles_selected.cs` and corresponding `passthrough_particles_selected.cs` file from a `2D selection` job, or you can use the particles directly from your extraction job (`particles.cs` and `passtrough_particles.cs`). Please pay attention for the first part of these instructions you will need to use a local motion or an extraction job. For the second half of these instructions you will be using a `homogeneous refinement`, `2D selection`, or `extraction job`. 
 
+### Steps
 ---
 
 1. Make a directory for your RELION project. Usually within /storage/my_userid/
